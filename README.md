@@ -1,6 +1,6 @@
 # 伊東颯紀 / Fuki Ito
 
-**データベースに強い Web エンジニア志望** — Aspiring web engineer with strong database skills
+**データ設計に強い SE（システムエンジニア）志望** — Aspiring systems engineer with strong data design skills
 
 東京国際工科専門職大学 工科学部 情報工学科 AI戦略コース（2028年3月 卒業見込み）  
 International Professional University of Technology, Department of Information Technology, AI Strategy Course (Class of 2028)
